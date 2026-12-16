@@ -1,7 +1,6 @@
 # tdarr-ffmpeg
 
-A container image holding one ffmpeg binary, for the Tdarr node in
-[alexmohr/infra](https://github.com/alexmohr/infra). The pod mounts it as a
+A container image holding one ffmpeg binary, for Tdarr. The pod mounts it as a
 read-only image volume and Tdarr encodes with it.
 
 Why not a stock ffmpeg: the AV1 flow uses `av1_nvenc -tune uhq`, which
